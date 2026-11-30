@@ -1472,6 +1472,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 
 [[AI Product and Business]] — Pricing, unit economics, adoption inside organisations, strategy, competition, labour and market effects, and how AI products get built and sold.
+- [[The Token Supercycle (Solana Foundation)]] — Lily Liu's op-ed arguing tokenization is a structural supercycle — issue, invest, distribute all at once — with AI agents as the new economic actors that need programmable money to transact.
 - [[Software Is Dead (codevoid)]] — codevoid's three-tier obituary: personal software already dead thanks to Claude Apps and prompt-instead-of-buy, enterprise software on its death bed pending robot-grade coordination, and consumer software alive only until standardised data interchange formats and a generalised "postal system" arrive.
 - [[Working With AI (Anthropic Enterprise Interviews)]] — Anthropic's 66 interviews across 58 enterprise customers: value tracks organizational change, layoffs are rare but hiring freezes and offshore contractor cuts are the displacement channel, and the winning strategy is reorganizing around AI — broadened roles, bottleneck redeployment, shared data — rather than top-down automation or bottom-up pockets.
 - [[We Need Smart People Who Give a Shit]] — Violet Pixel's polemic that complex systems are held together by people with intimate knowledge and the drive to make them work, and that AI-era layoffs plus LLM babysitting hollow out exactly those people — care-knowledge feedback as the glue, outages as early cracks.
