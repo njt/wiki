@@ -1295,6 +1295,10 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[When Smaller Models Win]] — An essay arguing that frontier general models are frequently the wrong tool for narrow tasks, and that small fine-tuned, self-hosted models — with control over the whole inference pipeline — are both cheaper and better…
 
 - [[Local Inference with Large Language Models (Mattheij)]] — Jacques Mattheij's practitioner guide to a $25k/8-GPU/240GB-VRAM local rig built for NDA-bound confidential proofreading: production-tested engine picks (llama.cpp over vLLM/SGLang), an all-Chinese open-weight model stable (Qwen 3.8 27B, DeepSeek, GLM 5.3), GPU-by-GPU hardware opinions, and PCIe switch boards for scaling past one case — ending at 3kW of "fancy space heater."
+## Local and Open Source Inference
+
+[[Photo to Space — a Single-File Photo-to-3D Workbench]] — a 15.2 MB single-file page that runs a 25M-parameter depth network (hand-written JS + WASM, GPTQ-style 4-bit weights, 99→12 MB) and an exact inverse-depth ray-marching shader entirely in the browser, exposing every pipeline stage as a live workbench; local inference at its smallest, most self-contained extreme.
+
 ## AI Research and Models
 
 - [[Introduction to Uncertainty (Henning)]] — Christian Henning's tutorial on when uncertainty estimates must be faithful to be useful: the lane-split MSE trap, confident-but-misspecified posteriors, conformal guarantees that don't ensure usefulness, and two case studies (defect inspection, wind reserves) that pull in opposite directions.
