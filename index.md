@@ -810,6 +810,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Software Engineering Craft]] — Engineering practice that predates and outlasts agents: simplicity, architecture, code review, testing, refactoring, debugging, technical writing, and how teams ship.
 
+- [[What It Costs to Run 4 Apps on My Own Servers]] — Akash Rajpurohit runs four paying SaaS products on one self-managed server for ~$45/month versus $360–$960 managed: the itemised counter-cost (tested restores, Ansible-everything, read-back config verification), a failure log of what broke, and when you shouldn't do this.
+
 - [[The Explorer Pattern (Larson)]] — Will Larson names the "Explorer Pattern" (Imprint's former "tech-led development"): one small group builds a working implementation that minimizes cross-team impact, then reconciles afterwards, on the premise that cheap rework broke process designed to avoid it — replication-style consistency at a primary, replicas that may be delayed but can't be wrong, and rules (sponsor, ≤5 people, public progress, narrowest viable changes, ship behind an internal flag) that guard against exploration drifting into unowned work.
 - [[Quebec (Yarn's Forced Aligner)]] — Yarn built a forced aligner reaching 77% of word edges within 20 ms of human labels (next best 54%, human agreement ~79%): a fenced exact decoder over MFA, a 19 MB boundary net, and Gemini-generated training labels validated three ways — measure-first ML engineering, constraints over model size.
 
