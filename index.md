@@ -415,6 +415,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[Jesse Vincent on Harnesses, AI Colleagues, and the End of Per-Token Billing]] — Jesse Vincent — creator of Superpowers, now building the Evener harness and the upcoming "Superpowers Z" product — sits down for a second interview covering where agentic coding actually is: harness design as the new…
 
 ## Coding Agents and Frameworks
+- [[Hopper — Alan's Internal Coding Agent]] — Tim Petricola on Alan's internal agent: one agent for every job, a single MCP Gateway controlling permissions and credentials, shared cloud sessions whose sites and dashboards outlive the conversation, and 25% of merged PRs now Hopper-authored.
 - [[Entire (Git Forge)]] — Entire's about page pitching a new Git-compatible forge for agent-human collaboration: prompts, decisions and agent sessions stored with every commit, Trails replacing the PR, eval-gated agent loops, CI at agent speed, and entire-brain turning the repo into a shared multi-agent memory.
 - [[agweb — A Browser Built Backwards for Agents]] — paul-nameless's macOS WebKit browser for coding agents: a headed window that never steals focus, driven over a Unix-socket CLI with snapshot diffs, workspace-per-agent isolation, idle-tab SIGKILL, and human-modelled pointer motion.
 - [[Cobalt — GraphQL from TypeScript]] — Cobalt's pitch page: a TS framework inferring GraphQL schemas and typed SDKs, explicitly architected for agent context windows — dense, collocated code as a token-cost strategy rather than an afterthought.
