@@ -1303,6 +1303,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Local and Open Source Inference
 
 [[Photo to Space — a Single-File Photo-to-3D Workbench]] — a 15.2 MB single-file page that runs a 25M-parameter depth network (hand-written JS + WASM, GPTQ-style 4-bit weights, 99→12 MB) and an exact inverse-depth ray-marching shader entirely in the browser, exposing every pipeline stage as a live workbench; local inference at its smallest, most self-contained extreme.
+- [[HT-Demucs 6-stem ONNX — Guitar and Piano Stems on Device]] — StemSplitio's first ONNX export of Meta's 6-stem HT-Demucs, adding guitar and piano stems, running PyTorch-free on CPU/CoreML/CUDA/browser with parity verification and a reusable export-surgery recipe.
 
 ## AI Research and Models
 
