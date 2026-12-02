@@ -1308,6 +1308,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Research and Models
 
+- [[Caveling-2-Mini — Trimming the Thinking]] — Caveman's Apache-2.0 post-train of Inkling-2-Mini cuts reasoning tokens 43.1% at xhigh while keeping 100.5% of base accuracy, via difficulty-gated self-distillation and verified preference optimization applied only to the 168 attention tensors — everything else byte-identical.
 - [[Introduction to Uncertainty (Henning)]] — Christian Henning's tutorial on when uncertainty estimates must be faithful to be useful: the lane-split MSE trap, confident-but-misspecified posteriors, conformal guarantees that don't ensure usefulness, and two case studies (defect inspection, wind reserves) that pull in opposite directions.
 - [[Latent Introspection]] — An open-weights replication of Anthropic's introspection work: Qwen2.5-Coder-32B detects which concept was steered into its earlier KV cache (1.66 bits MI) even while sampled outputs deny it, with the signal visible in middle-layer logits and suppressed in final layers — a demonstration that behavioral evaluation alone can miss latent capabilities.
 - [[Harvard CS 2881R — Challenges in AI Alignment and Safety]] — Boaz Barak's Fall 2026 Harvard graduate seminar on AI alignment and safety: a 13-lecture syllabus pairing frontier guest speakers (Altman, Schulman, Pachocki, Carlini, Toner, Cotra) with weekly student-run experiments on live LLM questions, agentic AI encouraged for coursework, and an unusually direct OpenAI conflict-of-interest disclosure.
