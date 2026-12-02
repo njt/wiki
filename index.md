@@ -1483,6 +1483,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 
 [[AI Product and Business]] — Pricing, unit economics, adoption inside organisations, strategy, competition, labour and market effects, and how AI products get built and sold.
+- [[The Uberization of Software]] — AI coding agents shatter software's informal medallion (technical fluency) the way ride-hailing broke taxi medallions: code volume booms, commodity builders' rents collapse, and value migrates to the platform layer plus a high-trust upper arm — with the apprenticeship gap unfunded.
 - [[The Token Supercycle (Solana Foundation)]] — Lily Liu's op-ed arguing tokenization is a structural supercycle — issue, invest, distribute all at once — with AI agents as the new economic actors that need programmable money to transact.
 - [[Software Is Dead (codevoid)]] — codevoid's three-tier obituary: personal software already dead thanks to Claude Apps and prompt-instead-of-buy, enterprise software on its death bed pending robot-grade coordination, and consumer software alive only until standardised data interchange formats and a generalised "postal system" arrive.
 - [[Working With AI (Anthropic Enterprise Interviews)]] — Anthropic's 66 interviews across 58 enterprise customers: value tracks organizational change, layoffs are rare but hiring freezes and offshore contractor cuts are the displacement channel, and the winning strategy is reorganizing around AI — broadened roles, bottleneck redeployment, shared data — rather than top-down automation or bottom-up pockets.
