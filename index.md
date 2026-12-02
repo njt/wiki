@@ -1452,6 +1452,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[USB Type-C and Power Delivery Architecture]] — TI's definitive 72-page e-book on the full USB-C/PD engineering stack: connector basics, protocol negotiation, USB4, EPR (240W), eUSB2 for sub-7nm nodes, and system-level block diagrams for every common end-equipment configuration
 
 ## Personal Agents
+- [[AI 'Prepping' for the Medium Term]] — Madhavapeddy's constructive-optimist prepping: own your digital identity and attention (Fastmail, self-hosting, RSS), not two bank accounts.
 
 [[Personal Agents]] — Agents that work for one person: assistants, personal automation, home and life management, messaging integrations, and the local-first tools people build for themselves.
 
