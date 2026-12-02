@@ -422,6 +422,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[agweb — A Browser Built Backwards for Agents]] — paul-nameless's macOS WebKit browser for coding agents: a headed window that never steals focus, driven over a Unix-socket CLI with snapshot diffs, workspace-per-agent isolation, idle-tab SIGKILL, and human-modelled pointer motion.
 - [[Cobalt — GraphQL from TypeScript]] — Cobalt's pitch page: a TS framework inferring GraphQL schemas and typed SDKs, explicitly architected for agent context windows — dense, collocated code as a token-cost strategy rather than an afterthought.
 - [[Agentic Algorithm Engineering (AAE)]] — Heidelberg's AAE skill for Claude Code/Codex runs the algorithm-engineering cycle autonomously: falsifiable hypothesis per experiment, correctness assertions after every change, keep-or-revert, one patch per accepted change — 8.9x on VieCut with identical output.
+- [[EDGAR (kana-ai)]] — Kana's open-source self-hosted AI engineer: a durable Postgres-backed workflow engine (transactional steps, leases, outbox, spend caps) driving tracker card → checked, adversarially-reviewed, human-merged PR, with systemd-unit sandboxing, an allow-listing model proxy, and swappable Claude Code/SDK/Codex runtimes.
 
 
 [[Coding Agents and Frameworks]] — Specific agents, harnesses, frameworks, runtimes and SDKs as projects: what they are, how they are built, and how they compare. File a source here when the interesting thing is the project itself rather than a general design principle.
