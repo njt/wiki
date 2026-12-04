@@ -1492,6 +1492,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Product and Business
 
+- [[The Organizational AI Gap (Mollick)]] — Ethan Mollick's 2x2 of multiplayer AI (teammate, skills, dark/twilight factories, org OS): AI is still single-player, so 10,000 seats equal 10,000 private accounts; automation is easy and displaces, expansion is hard and where the moat lives
 
 [[AI Product and Business]] — Pricing, unit economics, adoption inside organisations, strategy, competition, labour and market effects, and how AI products get built and sold.
 - [[The Uberization of Software]] — AI coding agents shatter software's informal medallion (technical fluency) the way ride-hailing broke taxi medallions: code volume booms, commodity builders' rents collapse, and value migrates to the platform layer plus a high-trust upper arm — with the apprenticeship gap unfunded.
