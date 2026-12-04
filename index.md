@@ -1313,6 +1313,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Research and Models
 
+- [[Haru-122B-A10B-Preview]] — higurashi's 122B open-weight (Apache 2.0) full-duplex speech-to-speech foundation model, a 30× scale-up from Haru-4B trained on real human conversation for backchanneling, laughter, and overlap in nine languages; the "GPT-3 moment" claim for speech AI, runnable on one RTX 4090 via 2-bit quantization.
 - [[Granite Docling V2 2B]] — IBM's 2.2B Apache-2.0 document-parsing VLM emitting the token-efficient, machine-validatable DocLang markup; 95.8% pooled over 20,502 pages beating larger systems, ~10 pages/s on one H100 via self-drafting MTP speculative decoding, with exemplary one-conversion-path evaluation methodology.
 - [[Caveling-2-Mini — Trimming the Thinking]] — Caveman's Apache-2.0 post-train of Inkling-2-Mini cuts reasoning tokens 43.1% at xhigh while keeping 100.5% of base accuracy, via difficulty-gated self-distillation and verified preference optimization applied only to the 168 attention tensors — everything else byte-identical.
 - [[Introduction to Uncertainty (Henning)]] — Christian Henning's tutorial on when uncertainty estimates must be faithful to be useful: the lane-split MSE trap, confident-but-misspecified posteriors, conformal guarantees that don't ensure usefulness, and two case studies (defect inspection, wind reserves) that pull in opposite directions.
