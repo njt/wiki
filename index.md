@@ -28,8 +28,6 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[Miscellany]] — Anything that fits none of the above. Reviewed periodically for topics that want to exist.
 
 ## Agent Coding Workflow
-
-[[Agent Coding Workflow]] — How practitioners actually work with coding agents day to day: the loop, prompting habits, planning rituals, verification over generation, maturity models, team and org practice, and what changes about the craft. Tool-specific Claude Code material goes to claude-code; review automation goes to ai-code-review.
 - [[From One Claude Code Session to a Team of Agents (Corwin)]] — RJ Corwin's year-long escalation from one nightly Claude session to a 10–11 worker "Pod" on Slack (Cook, tmux, Buzz, Catbox), ending where taste becomes the bottleneck: agents ship features, but can't tell if the game is fun.
 - [[How Neo4j Built a Graph Database in 20 Years and 10 Weeks]] — GDB-Engines' teardown of Relate, Neo4j's November 2026 embedded Rust graph database for agent memory: the platform-fit strategy behind a free cannibal, and an unusually well-documented case of agentic engineering (81% AI co-authored commits, ~560 immutable ADRs, tests verified against a real Neo4j).
 - [[Human Attention Is the Last Bottleneck (Yegge)]] — Yegge's year-end factory report: the SDLC gets Bitter Lesson'ed into the models, factories converge into personal entourages, and with every other constraint dissolved, human attention — several hundred beads blocked on him, ~20 closable a day — is the last, inelastic bottleneck.
@@ -827,6 +825,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Software Engineering Craft
 
 [[Software Engineering Craft]] — Engineering practice that predates and outlasts agents: simplicity, architecture, code review, testing, refactoring, debugging, technical writing, and how teams ship.
+- [[The Modern Marketing Implementation Process (Underwood)]] — Underwood's four-page walkthrough of what installing a marketing or analytics tag legally requires in 2026: risk assessment and third-party review before any data flows, then consent management, GPC handling, data inventories, supply-chain-hardened tagging and DSAR processes — the point where shipping one pixel becomes a multi-month, executive-attested process.
 
 - [[What It Costs to Run 4 Apps on My Own Servers]] — Akash Rajpurohit runs four paying SaaS products on one self-managed server for ~$45/month versus $360–$960 managed: the itemised counter-cost (tested restores, Ansible-everything, read-back config verification), a failure log of what broke, and when you shouldn't do this.
 
