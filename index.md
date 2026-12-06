@@ -831,6 +831,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Software Engineering Craft
 
 [[Software Engineering Craft]] — Engineering practice that predates and outlasts agents: simplicity, architecture, code review, testing, refactoring, debugging, technical writing, and how teams ship.
+- [[The Modern Marketing Implementation Process (Underwood)]] — Underwood's four-page walkthrough of what installing a marketing or analytics tag legally requires in 2026: risk assessment and third-party review before any data flows, then consent management, GPC handling, data inventories, supply-chain-hardened tagging and DSAR processes — the point where shipping one pixel becomes a multi-month, executive-attested process.
 
 - [[What It Costs to Run 4 Apps on My Own Servers]] — Akash Rajpurohit runs four paying SaaS products on one self-managed server for ~$45/month versus $360–$960 managed: the itemised counter-cost (tested restores, Ansible-everything, read-back config verification), a failure log of what broke, and when you shouldn't do this.
 
