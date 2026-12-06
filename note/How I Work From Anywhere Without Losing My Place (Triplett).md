@@ -1,4 +1,4 @@
-# How I Work From Anywhere Without Losing My Place (Trippett)
+# How I Work From Anywhere Without Losing My Place (Triplett)
 
 Jeff Triplett's five-tool stack — Tailscale, tmux, Mosh, cmux, Moshi — for a device-agnostic developer life where sessions (and the agents inside them) never die. The contribution is less the tools than the workflow shape: persistent remote sessions as the substrate for human-agent collaboration, with the human able to drop into an agent's terminal at any moment from any device.
 
