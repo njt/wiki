@@ -1287,6 +1287,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Local and Open Source Inference]] — Running models yourself: open-weight models, local inference engines, quantisation, hardware for inference at home or on the edge, and how open models track the frontier.
 
+- [[Abliteration Without Redistributing the Model (Suiche)]] — msuiche's argument that behaviour edits ship as a 478 KB–8.6 MB overlay (projective control vector or rank-1 LoRA) over a byte-identical base checkpoint — the weight-edit/projection equivalence, where it breaks on MoE and hyper-connections, and the honest finding that every cheap directional statistic misled while ablation-and-read didn't.
 - [[FlashAlign]] — Aevonix's per-request alignment layer for open-weight local models: fitted owner-mode profiles (abliteration-style refusal reduction) applied per request via a signed engine contract, with verified-contact identity gating, per-tool inheritance control, and nonce-replay protection
 - [[Singing on Two DGX Sparks]] — Gary Lau's viral meme with a payload: an AI-generated video made locally on two NVIDIA DGX Sparks running MiniMax H3.1, with the joke about RAM prices aimed at the people causing the hardware squeeze
 - [[DeepSeek 4.1 Flash Is a Frontier Model at Marginal Cost]] — A month of heavy use: DeepSeek 4.1 Flash is behaviourally indistinguishable from Opus at ~$0.003/task, thanks to a ~437× KV-cache reduction — and cheapness changes how you work
