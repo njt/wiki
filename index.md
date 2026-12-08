@@ -1327,6 +1327,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Research and Models
 
+- [[Cohere Transcribe 2 (Model Card)]] — Cohere Labs' open-weight 2B (and 450M Nano) Conformer ASR model for 14 languages: word timestamps and forced alignment from the same encoder pass, most accurate open model on the Open ASR Leaderboard, 0% hallucination on non-speech audio, Apache 2.0 with candid limitations.
 - [[Haru-122B-A10B-Preview]] — higurashi's 122B open-weight (Apache 2.0) full-duplex speech-to-speech foundation model, a 30× scale-up from Haru-4B trained on real human conversation for backchanneling, laughter, and overlap in nine languages; the "GPT-3 moment" claim for speech AI, runnable on one RTX 4090 via 2-bit quantization.
 - [[Granite Docling V2 2B]] — IBM's 2.2B Apache-2.0 document-parsing VLM emitting the token-efficient, machine-validatable DocLang markup; 95.8% pooled over 20,502 pages beating larger systems, ~10 pages/s on one H100 via self-drafting MTP speculative decoding, with exemplary one-conversion-path evaluation methodology.
 - [[Caveling-2-Mini — Trimming the Thinking]] — Caveman's Apache-2.0 post-train of Inkling-2-Mini cuts reasoning tokens 43.1% at xhigh while keeping 100.5% of base accuracy, via difficulty-gated self-distillation and verified preference optimization applied only to the 168 attention tensors — everything else byte-identical.
