@@ -1504,6 +1504,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Product and Business
 
+- [[Agentic Commerce and Cart Construction (Stratechery)]] — Ben Thompson's argument that agentic commerce is measured on the wrong unit: not the transaction but cart construction, where a partner-agent solves a job and assembles multi-supplier carts — with the V1-trap diagnosis of Alexa for Shopping and the case that Meta is squandering its one chance to monetize Muse's context.
+
 - [[The Organizational AI Gap (Mollick)]] — Ethan Mollick's 2x2 of multiplayer AI (teammate, skills, dark/twilight factories, org OS): AI is still single-player, so 10,000 seats equal 10,000 private accounts; automation is easy and displaces, expansion is hard and where the moat lives
 
 [[AI Product and Business]] — Pricing, unit economics, adoption inside organisations, strategy, competition, labour and market effects, and how AI products get built and sold.
