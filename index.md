@@ -1318,6 +1318,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[Tiny Audio]] — Alex Kroman's trainable-for-$25 ASR system: frozen speech encoder + frozen LLM joined by a ~80M-param MLP projector at 1.84% LibriSpeech WER, with measured findings on projector norms, LoRA perturbation vs full fine-tuning, and encoder random-walk — plus a batched HTTP server and a 3.5-hour course
 - [[When Smaller Models Win]] — An essay arguing that frontier general models are frequently the wrong tool for narrow tasks, and that small fine-tuned, self-hosted models — with control over the whole inference pipeline — are both cheaper and better…
 
+- [[Cohere Transcribe 2 Nano]] — Cohere Labs' Apache-2.0 450M ASR model for 14 languages: one FastConformer pass transcribes, word-times to 10 ms and forced-aligns; beats the previous 2B release with a quarter of the parameters, 8,120 RTFx on one H100, 0.61% vs 48.71% hallucination on non-speech audio, and a candid limitations list (no streaming, no prompting, no diarisation)
 - [[Local Inference with Large Language Models (Mattheij)]] — Jacques Mattheij's practitioner guide to a $25k/8-GPU/240GB-VRAM local rig built for NDA-bound confidential proofreading: production-tested engine picks (llama.cpp over vLLM/SGLang), an all-Chinese open-weight model stable (Qwen 3.8 27B, DeepSeek, GLM 5.3), GPU-by-GPU hardware opinions, and PCIe switch boards for scaling past one case — ending at 3kW of "fancy space heater."
 ## Local and Open Source Inference
 
