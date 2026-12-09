@@ -216,6 +216,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 - [[Tmux for AI Agents (crystl)]] — crystl's practical guide to tmux as agent harness (send-keys/capture-pane scripting, agent-tuned .tmux.conf, pane-scraping status line) plus an honest "Where tmux stops" list that doubles as the pitch for agent-aware terminals.
 - [[REA — Reverse Engineering with Your Coding Agent]] — REA (rea.tools) gives a coding agent RE tooling over native binaries, JS/Electron/ASAR and browser runtime activity, installed by the agent itself via `npx rea-agents@latest setup`; its landing-page demos recover Chrome dinosaur's speed rule and Windows Calculator's %-button branch logic from live JS and x86-64 assembly, each verified against the running original before a rebuilt artifact keeps the recovered rule.
+- [[Confessions of a Good Samaritan Coder]] — dgt's confession that he uses agents to file issues and PRs into codebases he barely knows, argued as free QA rather than slop: the failing test as the anti-slop currency, the agent as the replacement for the human project ambassador, and etiquette (follow up on issues, see PRs through to merge).
 
 ## Claude Code
 
