@@ -1550,6 +1550,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 - [[CacheCon]] — First-year Fort Collins infosec conference site as manifesto: privacy by architectural removal (no badge data, no lead lists, no app, no analytics), Leave No Trace as the literal privacy policy, and conference social engineering stated as enforceable park regulations.
 
+- [[What Happens When AI Replaces Everyones Thinking]] — Kyle's essay on full thought replacement by AI, the human-vs-LLM audience distinction collapsing as code goes machine-to-machine, and voice convergence from everyone talking to the same helpful model.
+
 [[The Usefulness of Useless Knowledge (Flexner)]] — Flexner's 1939 Harper's essay: Maxwell and Hertz, not Marconi, made radio; curiosity rather than utility drives the discoveries that later prove most useful — and the IAS was built to protect exactly that freedom.
 
 - [[Five Kinds of Organizational Debt (Bond)]] — Suzan Bond's Constellary taxonomy splitting org debt into leadership, relational, structural, systems and reality debt, each with "org smells", plus the reinforcing cycles (reality → leadership → relational) and phase-predictable combinations — and the prescription that org-chart fixes are "new structures for old behaviors" unless leadership changes first.
