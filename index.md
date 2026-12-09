@@ -1558,6 +1558,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Ideas and Culture]] — Essays and arguments about how we think and work: philosophy, history, creativity, organisations, learning, and the culture around technology.
 - [[The Short Age of Dragon Riders (Atilloy)]] — A theoretical physicist's November 2026 field report: models in a proper harness now beat most junior physicists at technical work, the manual craft is gone regardless, the Fields-medalist "process was the point" retreat is sore-loser talk, and the prescription is riding the dragon — taste and direction atop machine execution — during a transient whose end he can see coming but not name.
+- [[Understanding Systems Suspense (Polaris)]] — A 2023 Polaris game-design workgroup report naming systems suspense and surprise: the player's mental model as a box, surprise as its shear, suspense as active awareness of fuzzy edges, with multiplicativity (not addition) as what makes a systems swerve land.
 - [[HUMAN.md — A Manifesto for Human Contribution in the AI Era]] — Briana May's ten-point notes-to-self manifesto on what humans still bring when models are very good: deliberate rule-breaking, human advocacy, ownership of output, and refusing to be a spectator to your own generation.
 
 [[Ideas and Culture]] — Essays and arguments about how we think and work: philosophy, history, creativity, organisations, learning, and the culture around technology.
