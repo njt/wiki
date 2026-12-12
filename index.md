@@ -1494,6 +1494,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Personal Agents]] — Agents that work for one person: assistants, personal automation, home and life management, messaging integrations, and the local-first tools people build for themselves.
 
+- [[Linger (simplexai-labs)]] — Open-source personal agent with a Claude-class brain on a 12 GB GPU: PolyStrata MoE expert-tiered inference, a two-level personal-wiki-plus-memory design with app-enforced edit contracts, Meta/AlterEgo task delegation, and nightly proactive-rule learning.
 - [[Edition (obra)]] — Jesse Vincent's self-hosted RSS reader as an attention firewall: one Go binary + SQLite file, a SQLite job-queue AI pipeline that clusters same-story coverage into neutral briefings, and affinity ranking that dims but never hides
 - [[Edition — Self-Hosted RSS Reader (obra)]] — Re-ingest of the Edition product page: muted-not-read tuning, one-keystroke chronological escape hatch, offline-first IndexedDB sync, passkeys over Tailscale, FreshRSS/OPML migration, and AI as a strictly optional bolt-on
 - [[Timetattle]] — Ben Syverson's macOS forensic time-reconstruction tool: an immutable event store of work traces (Claude Code transcripts, git, knowledgeC, Biome) with disposable clustering on top, separating observed from inferred hours so a fixed-price contract's overrun is visible before the invoice.
