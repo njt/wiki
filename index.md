@@ -853,6 +853,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Software Engineering Craft]] — Engineering practice that predates and outlasts agents: simplicity, architecture, code review, testing, refactoring, debugging, technical writing, and how teams ship.
 - [[Software Factories Should Have a Low Output Volume (Goedecke)]] — Goedecke inverts the factory debate's target metric: generate heavily internally but emit one small, actually-good PR a day, because the bottleneck was never code volume but taste and judgement about what to build.
+- [[Formal Methods Theater (Hillel Wayne)]] — Wayne coins "formal methods theater" for AI-era performative verification: a checklist of signs from unreadable AI-written specs to trusting the AI's claim of proof, trading formalization for "AI correctness and AI alignment."
 - [[The Modern Marketing Implementation Process (Underwood)]] — Underwood's four-page walkthrough of what installing a marketing or analytics tag legally requires in 2026: risk assessment and third-party review before any data flows, then consent management, GPC handling, data inventories, supply-chain-hardened tagging and DSAR processes — the point where shipping one pixel becomes a multi-month, executive-attested process.
 
 - [[What It Costs to Run 4 Apps on My Own Servers]] — Akash Rajpurohit runs four paying SaaS products on one self-managed server for ~$45/month versus $360–$960 managed: the itemised counter-cost (tested restores, Ansible-everything, read-back config verification), a failure log of what broke, and when you shouldn't do this.
@@ -1016,6 +1017,12 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[It Sounds Easy]] — Dan Luu's "It Sounds Easy" is an argument against the most durable form of tech-industry armchair expertise: the claim that some large company's product could be built by a handful of people, and that its thousands of…
 
 - [[A Contemporary Vocabulary for Testing (Keleş)]] — Replaces the vibes-based unit/integration/E2E taxonomy with a three-axis design space: test scope, falsified hypothesis, and oracle — with oracles cleanly split from input-generating methods, uniting snapshot tests, type systems, fuzzing, and DST in one frame.
+
+## Miscellany
+
+[[Miscellany]] — Anything that fits none of the above. Reviewed periodically for topics that want to exist.
+- [[Physlib — Digitalizing Physics in Lean 4]] — Open-source community project formalizing theoretical physics in Lean 4, notable for its signed, verifiable contribution reports that give checkable credit for reviewing, refactoring, and maintenance work.
+
 ## Databases and Data
 
 [[Databases and Data]] — Storage engines, query systems, data modelling, file formats, data pipelines, and how data systems are designed and operated.
@@ -1726,7 +1733,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[DRI'ing Your Career — Cate Huston]] — A ytx-gist digest plus transcript of Cate Huston's careers talk (the machine transcript renders her "Kate Houston"; the intro's bio — client engineering at DuckDuckGo, author of The Engineering Leader, coach — is hers): tech workers were pampered Instagram raccoons and "we live in Toronto now," so be the DRI of your career — proximate objectives you actually control, planted opportunities, a raccoon squad instead of one manager, coachability as receptiveness × actionability, feedback triage, and quitting from power rather than confusion, with the digest's own honest audit of what the advice leaves open
 - [[Adam Conover — How Hollywood Killed the Sitcom]] — Adam Conover's video essay takes a question that is usually answered with culture-war mush — "why did TV comedies get bad?" — and answers it with industrial economics.
 
-## Miscellany
+## Software Engineering Craft
+
 
 [[Miscellany]] — Anything that fits none of the above. Reviewed periodically for topics that want to exist.
 - [[Physlib — Digitalizing Physics in Lean 4]] — Open-source community project formalizing theoretical physics in Lean 4, notable for its signed, verifiable contribution reports that give checkable credit for reviewing, refactoring, and maintenance work.
