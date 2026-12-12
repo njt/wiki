@@ -514,6 +514,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Agent Orchestration
 
+- [[Lessons from Designing the Collaboration Layer (Agents&)]] — A year-long retrospective on building collaboration infrastructure for human-agent teams: the 3C challenge ladder (communication, coordination, collaboration), the reframe of agents from task solvers to long-lived "context holders", harness-agnostic MCP-threaded hub design, and self-tracked ~3× agent-work gains across three tooling eras.
 - [[Online Harvey Agent Platform (Joey Wang)]] — Joey Wang on Spectre, Harvey's internal agent platform: host engineers' favourite agents rather than replace them, build the follow-up loop from alert to reviewed PR, expose every action as a CLI so any agent can drive it, and survive alert storms (~900 duplicate agents on one bug) with dedup plus queue-based admission control — ending unresolved at merge contention on a moving main branch.
 - [[Workstreams and the Checkpoint Ladder (Factory)]] — Luke Alvoeiro on Factory's post-Missions rebuild: workstreams as standing goals with OS-style orchestrators, sandbox environments, shared agent memory, and autonomy ramped L1→L4 behind a measured regret-free merge rate (52% of Factory's own PRs now come from workstreams).
 
