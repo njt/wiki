@@ -1491,6 +1491,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Personal Agents
 - [[AI 'Prepping' for the Medium Term]] — Madhavapeddy's constructive-optimist prepping: own your digital identity and attention (Fastmail, self-hosting, RSS), not two bank accounts.
+- [[Offload the Commands, Not the Agents (Chavda)]] — Ajay Chavda's self-hosted agent factory that inverts Dmitry Kudryavtsev's design: keep every agent on the desktop, offload only the expensive commands (tests, builds, lints) to six old PCs behind a PATH-shadowing `go` wrapper with memory-budgeted admission control — 93,500 commands queued at 0.6s median overhead, plus a gated herdr-lane pipeline with reviewer-disprove-forge cycles and a candid self-audit of where Dmitry's security design is better.
 
 [[Personal Agents]] — Agents that work for one person: assistants, personal automation, home and life management, messaging integrations, and the local-first tools people build for themselves.
 
