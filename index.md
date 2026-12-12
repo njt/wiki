@@ -1007,6 +1007,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Databases and Data
 
 [[Databases and Data]] — Storage engines, query systems, data modelling, file formats, data pipelines, and how data systems are designed and operated.
+- [[nano (SIEM)]] — Self-hosted Rust SIEM on ClickHouse + Postgres: nom-parsed piped query language (nPL) compiled to bloom-index-aware ClickHouse SQL, leaderless SKIP LOCKED detection scheduling, data-driven OCSF field resolution, and a coding-agent deployment skill shipped as product surface.
 - [[A Query Planner for the Whole Application (Foldkit Plus)]] — Semantic invalidation via finite differencing: derive change expressions for declared observations, cancel preserved aggregates, and let a whole-application planner materialize summaries (even ones it invents) that beat naive fine-grained reactivity.
 - [[USearch v3 — One Graph Across RAM, VRAM and NVMe]] — Unum's v3 rewrite: one proximity graph with RAM/VRAM/NVMe "residencies" over shared SafeGraphs checkpoints, per-CPU-generation SIMD/atomics kernels, mutex-free model-checked concurrency, refine/absorb macro-operations, and matched-recall benchmarks beating FAISS on every workload.
 - [[OpenData Vector]] — OpenData's MIT-licensed stateless vector search engine on SlateDB: IVF/SPANN indexing and LIRE compaction chosen for object-storage round-trip economics, share-everything state with no node communication, and 100M vectors for ~$350/mo — the third-generation (stateless) architecture applied to vector search.
