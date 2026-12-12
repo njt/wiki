@@ -627,6 +627,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Guardrails and Feedback Loops
 
+- [[Towards Safer Frontier AI Development (AISI)]] — AISI's first three draft technical best practices for frontier AI (monitoring, R&D-transparency, pre-activity risk documentation), built on falsifiable safety claims, independent verification, and an adversarial monitoring bar that assumes the system may evade detection.
 - [[When Coding Agents Change Their Own Rules (Uemura)]] — A one-person agent lab's field notes on why diff review breaks at agent speed (volume, composition, time-shifted risk), with a scope-based four-outcome contract (`PROPOSE:scope`), a gradual prose-to-code formalization ladder with a measured pruning limit, and escalation economics with blind-prediction auditing.
 - [[Vibeproving for Bug Finding (Sarkar)]] — KC Sivaramakrishnan's IndiCS 2026 talk: agents found 124 OCaml 5 runtime bugs, none first by a proof — 47 of 50 modelling defects came from the close code-reading that formal modelling forces, with proofs acting as the guardrail (failed proofs exposed model-vs-C discrepancies) and slow checks as the reason Veil gave way to Lean.
 - [[And the Proof Is Checked in Lean (Buzzard)]] — Kevin Buzzard's four-test checklist for believing "it's checked in Lean" when the code is AI-generated: statement fidelity, compilation in a sandbox, lake comparator against statement-redefinition hacks, and multi-kernel paranoia — with the coda that a verified Lean proof guarantees nothing about the PDF beside it.
