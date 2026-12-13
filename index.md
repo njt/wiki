@@ -1582,6 +1582,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[Ideas and Culture]]
 
+- [[Attention Really Is All You Need (Alexander)]] — Nick Alexander's essay on focused human attention at an all-time low: Orwell and Huxley each half right about the smartphone (soma and telescreen in one glass), scholē and Madison's winter of reading as the lost alternative, and an economics of making fewer things well.
+
 - [[CacheCon]] — First-year Fort Collins infosec conference site as manifesto: privacy by architectural removal (no badge data, no lead lists, no app, no analytics), Leave No Trace as the literal privacy policy, and conference social engineering stated as enforceable park regulations.
 
 - [[What Happens When AI Replaces Everyones Thinking]] — Kyle's essay on full thought replacement by AI, the human-vs-LLM audience distinction collapsing as code goes machine-to-machine, and voice convergence from everyone talking to the same helpful model.
