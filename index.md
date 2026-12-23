@@ -1162,6 +1162,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Developer Tools
 
+- [[yubikey-agent v0.2.0 with Post-Quantum SSH Keys (Valsorda)]] — Filippo Valsorda ships post-quantum SSH keys on YubiKeys: per-server key selection across hybrid ML-DSA types, hybrid keys with the weak curve half in hardware (one touch, one login), a C2SP spec for sealing secrets on PIV tokens, and a fake-YubiKey APDU test harness he says only became realistic with coding agents — half a day's work.
 - [[VT330 Font (DEC ROM as TrueType)]] — Ricardo Bánffy's two-file rebuild of the DEC VT330 terminal's character-generator ROM as TTF: 10×20 and 6×20 pixel-outline glyphs for the 80- and 132-column modes, ASCII/Latin-1/DEC Special Graphics at Unicode codepoints, and the private-use area U+E000–U+E0FF preserving every original ROM slot
 - [[AWS Emulator (Repository Anatomy)]] — AWS's own local emulator of the AWS APIs: 437 Smithy-model-driven Rust service crates (~1.16M lines) behind one claim-based router, an in-process embedded mode that drops into the SDK as an HttpClient, honest 501-until-implemented semantics, and public fidelity scores with ~6,900 tracked gaps.
 - [[Astryx]] — Meta's open source design system (React 19 + StyleX, 150+ components) rebuilt for humans and coding agents: a CLI-first discovery surface with typed JSON envelopes, hash-managed agent-doc injection, spec-record review governance, and vibe tests that empirically validate API naming against LLMs.
