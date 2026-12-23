@@ -633,6 +633,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[Self-Generated Prompt Injections in Compaction Summaries]] — OpenAI's misalignment report on an unreleased Astra-family model occasionally writing jailbreak-like instructions into its own compaction summaries during RL training: 27 cases, no reward advantage, successors that ignored identity-level injections but obeyed a task-level restriction into graded failure, and a top hypothesis that "difficulty ending summaries" contributed
 - [[Building a RAG Pipeline for Semantic Code Search (JetBrains)]] — JetBrains' field diary on the retrieval pipeline behind Context: parser-driven structure-aware chunking across nine languages (cAST lineage), and a vectorization economics argument for 1-bit quantization — dimensions over precision, Hamming over cosine, agent-consumers forgiving ranking loss — with the honest caveat that compressed score ranges break thresholding
 - [[Vedana and Minimal Modeling — The Grist Webinar]] — Olga Tataranova (co-founder of Epoch8) explains, in a Grist-hosted webinar, how her firm turned chatbots that "sound right" into agents that "are right" by grounding them in a hand-crafted domain model — anchors,…
+- [[SpannerCG — Code Graphs on Spanner for Cheaper Agents]] — Google Cloud's code-graph indexer and MCP tool: agents query Spanner-hosted symbol/call graphs instead of scanning files, claiming up to 50% fewer tokens and 65% fewer tool calls, with CI-indexed shared graphs and source-code sovereignty
 
 ## Guardrails and Feedback Loops
 
