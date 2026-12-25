@@ -1174,6 +1174,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Developer Tools
 
+- [[Redmi 13C Mainline Linux — A Budget Phone as a 90 Hz Homelab Node]] — jowyiwnl's porting kit: native Debian 13 on mainline Linux 7.4 for the MediaTek Helio G85 Redmi 13C, with a 90 Hz Novatek panel driver, a DVFSRC "passthrough mode" for closed vendor firmware, and battery/eMMC longevity engineering for 24/7 homelab duty.
 - [[yubikey-agent v0.2.0 with Post-Quantum SSH Keys (Valsorda)]] — Filippo Valsorda ships post-quantum SSH keys on YubiKeys: per-server key selection across hybrid ML-DSA types, hybrid keys with the weak curve half in hardware (one touch, one login), a C2SP spec for sealing secrets on PIV tokens, and a fake-YubiKey APDU test harness he says only became realistic with coding agents — half a day's work.
 - [[USB-LiDAR-VL53L9 — A dToF Node Done Properly]] — Open-hardware USB-C LiDAR+IMU node (KiCad PCB, STM32 bare-metal firmware, CRC'd binary CDC protocol with sensor-side back-pressure, WASM depth processing in a Three.js web app) engineered with production-grade failure handling at every layer.
 - [[VT330 Font (DEC ROM as TrueType)]] — Ricardo Bánffy's two-file rebuild of the DEC VT330 terminal's character-generator ROM as TTF: 10×20 and 6×20 pixel-outline glyphs for the 80- and 132-column modes, ASCII/Latin-1/DEC Special Graphics at Unicode codepoints, and the private-use area U+E000–U+E0FF preserving every original ROM slot
