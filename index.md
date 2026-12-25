@@ -1519,6 +1519,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 [[AI Infrastructure and Hardware]] — The physical and platform layer: chips, data centres, energy, serving infrastructure, cloud platforms, and the economics of compute.
 
+- [[Inference Economics Overview (Alderson)]] — Martin Alderson's consolidated primer on token cost: bandwidth-bound decode, active params as the key number, batch economics, and the electricity-industry conclusion that utilisation — not hardware — is the unsolved 3am problem
 - [[Tokens Too Cheap to Meter]] — jyn's evidence-stacked case that per-task AI cost falls ~2.5 orders of magnitude/year (GPUs, MoE, Mamba hybrids, inference engines, Jev-class classifiers), making intelligence infrastructure and quality/access the new bottleneck
 - [[In-House LLM Serving at Netflix]] — Netflix's production LLM stack: vLLM inside Triton with dual gRPC/OpenAI frontends, constrained decoding rewritten from per-request Python to batch-level C++, and the operational gaps between vendor tooling and production reality
 - [[The Tokens You Can't Wait For]] — Text diffusion models as the fix for the GPU hangover: when batching is impossible, parallel generation turns idle owned compute into saturated assets
