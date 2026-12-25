@@ -1050,6 +1050,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 
 [[Databases and Data]] — Storage engines, query systems, data modelling, file formats, data pipelines, and how data systems are designed and operated.
+- [[Iceberg Is Finally Usable (Ritschel)]] — Nico Ritschel's field report on running a 15-billion-row S3 Tables (Iceberg) stack almost fully on DuckDB 2.x: profiling per-row equality deletes as the query cliff, landing a hash-probe fast path upstream (10+ min → 28s, ~5x memory) via an AI-assisted PR when DuckDB barred AI contributions, Duckflight serving DuckDB over Postgres wire and MCP, and the DIY-cost thesis.
 - [[Intuitive Wildcard Queries for Semistructured Data]] — Kirk J. Krauss's wildcard-driven query methods for JSON/XML/CSV (targeted, vectorized, and wild-select-as-SQL over a C++ Uniseries class), scaling via leave-in-place slices of mmap'd files — plus an essay on non-ML innovation failing to find a publication outlet.
 - [[Luxir — Full-Spectrum Search Engine]] — An open-source native-code search engine combining full-text, vector, and faceted search in one pass: scale-up-first architecture, exact counts, and everything composing in one query tree.
 - [[GenDB-V — AI-Generated and Formally Verified Database Systems]] — AI agents synthesize SQL engines specialized to hardware and workload yet formally verified against fixed SQLSpec targets in Verus: 5.7–61× over DuckDB/Umbra, robust-code synthesis against self-built attack databases, and wrong answers exposed in Umbra and testing-based synthesis.
