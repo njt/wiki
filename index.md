@@ -1379,6 +1379,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Local and Open Source Inference
 
 [[Photo to Space — a Single-File Photo-to-3D Workbench]] — a 15.2 MB single-file page that runs a 25M-parameter depth network (hand-written JS + WASM, GPTQ-style 4-bit weights, 99→12 MB) and an exact inverse-depth ray-marching shader entirely in the browser, exposing every pipeline stage as a live workbench; local inference at its smallest, most self-contained extreme.
+- [[Two Broken OnePlus Phones Run Qwen4-35B-A3B]] — Two $340 broken OnePlus Open foldables networked over 2.5Gb Ethernet with llama.cpp RPC run Qwen4-35B-A3B Q4 at 25 tok/s and a 250K context window — MoE sparsity making junk-hardware distributed inference viable
 - [[HT-Demucs 6-stem ONNX — Guitar and Piano Stems on Device]] — StemSplitio's first ONNX export of Meta's 6-stem HT-Demucs, adding guitar and piano stems, running PyTorch-free on CPU/CoreML/CUDA/browser with parity verification and a reusable export-surgery recipe.
 
 ## AI Research and Models
