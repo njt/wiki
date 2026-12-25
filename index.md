@@ -1043,6 +1043,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 
 [[Databases and Data]] — Storage engines, query systems, data modelling, file formats, data pipelines, and how data systems are designed and operated.
+- [[Intuitive Wildcard Queries for Semistructured Data]] — Kirk J. Krauss's wildcard-driven query methods for JSON/XML/CSV (targeted, vectorized, and wild-select-as-SQL over a C++ Uniseries class), scaling via leave-in-place slices of mmap'd files — plus an essay on non-ML innovation failing to find a publication outlet.
 - [[Luxir — Full-Spectrum Search Engine]] — An open-source native-code search engine combining full-text, vector, and faceted search in one pass: scale-up-first architecture, exact counts, and everything composing in one query tree.
 - [[nano (SIEM)]] — Self-hosted Rust SIEM on ClickHouse + Postgres: nom-parsed piped query language (nPL) compiled to bloom-index-aware ClickHouse SQL, leaderless SKIP LOCKED detection scheduling, data-driven OCSF field resolution, and a coding-agent deployment skill shipped as product surface.
 - [[A Query Planner for the Whole Application (Foldkit Plus)]] — Semantic invalidation via finite differencing: derive change expressions for declared observations, cancel preserved aggregates, and let a whole-application planner materialize summaries (even ones it invents) that beat naive fine-grained reactivity.
