@@ -1630,6 +1630,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 - [[Intellectual Debt After Generative AI (O'Sullivan)]] — O'Sullivan's Noema essay extending Cunningham's technical debt and Zittrain's intellectual debt into the LLM era: correctness is more dangerous than hallucination, unaccountable reliance is "unsecured" debt, and the remedy is institutional (oral exams, human-review rights, budgeted verification) rather than individual virtue.
 
+- [[The Fate of Classics (Devereaux)]] — Bret Devereaux's defence of Classics amid department closures: the "Burn It All Down" critics were right about empire's entanglement but wrong about strategy (administrators burned the field and rebuilt nothing), and impact — not heritage or taste — is the defensible standard for why Greece and Rome, with Han China as the only peer, still earn pride of place in a broadened "global antiquity".
 - [[Attention Really Is All You Need (Alexander)]] — Nick Alexander's essay on focused human attention at an all-time low: Orwell and Huxley each half right about the smartphone (soma and telescreen in one glass), scholē and Madison's winter of reading as the lost alternative, and an economics of making fewer things well.
 
 - [[CacheCon]] — First-year Fort Collins infosec conference site as manifesto: privacy by architectural removal (no badge data, no lead lists, no app, no analytics), Leave No Trace as the literal privacy policy, and conference social engineering stated as enforceable park regulations.
