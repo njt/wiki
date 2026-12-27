@@ -648,6 +648,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 - [[SpannerCG — Code Graphs on Spanner for Cheaper Agents]] — Google Cloud's code-graph indexer and MCP tool: agents query Spanner-hosted symbol/call graphs instead of scanning files, claiming up to 50% fewer tokens and 65% fewer tool calls, with CI-indexed shared graphs and source-code sovereignty
 
 ## Guardrails and Feedback Loops
+- [[Nimzo — Infrastructure Factory with Governance]] — Nimzo's product page for an IaC "infrastructure factory": a deterministic policy engine in the PR path that approves rules with pass/fail examples, auto-fixes violations with the rule named, and routes exceptions as recorded waivers
 
 - [[Towards Safer Frontier AI Development (AISI)]] — AISI's first three draft technical best practices for frontier AI (monitoring, R&D-transparency, pre-activity risk documentation), built on falsifiable safety claims, independent verification, and an adversarial monitoring bar that assumes the system may evade detection.
 - [[A Reference of Formal Verification Tools (Quint)]] — Quint's living reference of formal verification tools grouped by approach (model checkers, proof assistants, verification-aware languages, property-on-code provers), notable for tracking which tools have official, community, or research AI tooling (MCP servers, agent skills, proof-writing agents) — the map of where formal methods meet coding agents.
