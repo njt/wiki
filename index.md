@@ -1595,6 +1595,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## AI Product and Business
 
+- [[What We Do for a Living (Andrew Yang)]] — Yang re-ups his 2020 UBI thesis against economist Molly Kinder's occupational data: AI targets the cognitive professional jobs that grew to half the workforce, compressing the century-old skill premium, and retraining won't rescue most workers.
+
 - [[Twelve Factors the Task-Based Model Misses (New Things Under the Sun)]] — An economics caveat-list against single-model extrapolation: twelve factors (data constraints, reverse-engineering boom, diffusion, relational goods, political economy…) the task-based model abstracts away, with the honest verdict that growth is hard to dramatically shift and the error bars are wide.
 
 - [[Agentic Commerce and Cart Construction (Stratechery)]] — Ben Thompson's argument that agentic commerce is measured on the wrong unit: not the transaction but cart construction, where a partner-agent solves a job and assembles multi-supplier carts — with the V1-trap diagnosis of Alexa for Shopping and the case that Meta is squandering its one chance to monetize Muse's context.
