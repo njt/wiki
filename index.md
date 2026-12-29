@@ -1193,6 +1193,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Developer Tools
 
+- [[Majorsilence Reporting — Open-Source .NET RDL Engine]] — Apache 2.0 RDL reporting engine for .NET 8/10: parse RDL XML, fetch once from SQL/JSON/C# objects, render to PDF/Excel/HTML/CSV cross-platform — pitched as the NuGet-package alternative to Crystal Reports and SSRS's Windows report server.
 - [[Mast — A Clean-Room Windows Runtime for Apple Silicon]] — MetalSharp's Wine-free Windows runtime for Apple silicon: a 5.4k-line x86→arm64 block translator with a Lean-proved arithmetic core, 10,873 reimplemented Windows functions in the Rattle language, all written by language models under enforced clean-room rules with per-function provenance and an agent-first `tools/dev` build harness.
 - [[Redmi 13C Mainline Linux — A Budget Phone as a 90 Hz Homelab Node]] — jowyiwnl's porting kit: native Debian 13 on mainline Linux 7.4 for the MediaTek Helio G85 Redmi 13C, with a 90 Hz Novatek panel driver, a DVFSRC "passthrough mode" for closed vendor firmware, and battery/eMMC longevity engineering for 24/7 homelab duty.
 - [[yubikey-agent v0.2.0 with Post-Quantum SSH Keys (Valsorda)]] — Filippo Valsorda ships post-quantum SSH keys on YubiKeys: per-server key selection across hybrid ML-DSA types, hybrid keys with the weak curve half in hardware (one touch, one login), a C2SP spec for sealing secrets on PIV tokens, and a fake-YubiKey APDU test harness he says only became realistic with coding agents — half a day's work.
