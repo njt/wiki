@@ -1641,6 +1641,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 - [[Intellectual Debt After Generative AI (O'Sullivan)]] — O'Sullivan's Noema essay extending Cunningham's technical debt and Zittrain's intellectual debt into the LLM era: correctness is more dangerous than hallucination, unaccountable reliance is "unsecured" debt, and the remedy is institutional (oral exams, human-review rights, budgeted verification) rather than individual virtue.
 
+- [[Problem Finding (Rachel Thomas)]] — Thomas's NeurIPS 2026 keynote essay: 50 years of problem-finding research (art, molecular biology, industrial design) shows the hard part is formulating the problem, which automation agents structurally skip; Narayanan's automation-vs-collaboration split as the industry's unmade choice.
+
 - [[The Fate of Classics (Devereaux)]] — Bret Devereaux's defence of Classics amid department closures: the "Burn It All Down" critics were right about empire's entanglement but wrong about strategy (administrators burned the field and rebuilt nothing), and impact — not heritage or taste — is the defensible standard for why Greece and Rome, with Han China as the only peer, still earn pride of place in a broadened "global antiquity".
 - [[Attention Really Is All You Need (Alexander)]] — Nick Alexander's essay on focused human attention at an all-time low: Orwell and Huxley each half right about the smartphone (soma and telescreen in one glass), scholē and Madison's winter of reading as the lost alternative, and an economics of making fewer things well.
 
