@@ -274,6 +274,8 @@ Every source has a note, listed here under its primary topic. The topics are the
 
 ## Agent Architecture
 
+- [[Cross-Agent Components (Udell)]] — Udell's essay arguing harnesses, sessions, subagents and models have all become pluggable components, with Bram's cross-agent search, session groups, intentional compaction with ADR mining, and observable subagents as the working evidence.
+
 [[Agent Architecture]] — How a single agent is built, as principles and patterns: harness design, control loops, state, delegation inside one agent, error handling, agent UX, and design essays. Specific agents and frameworks as projects go to coding-agents-and-frameworks; tool protocols go to mcp-and-tool-protocols.
 - [[Speculative Design in Unreasonable Times (Appleton)]] — Maggie Appleton's LGTM talk: speculative-design habits for exponential change (weak signals, n-th order effects, public falsifiable theories), thick interfaces over chat (Chopin), the orchestrator pattern with decision cards and proofs (Hive), and malleable software as everyone's own version.
 - [[2027 Is the Year of the Human Harness (Obie Fernandez)]] — Prediction that agent harnesses commoditise by end-2027 while the differentiating artifact becomes the "human harness": personalised software keeping the accountable decider engaged, with time-per-approval alerted on like an error rate.
