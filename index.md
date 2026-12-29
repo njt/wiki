@@ -881,6 +881,7 @@ Every source has a note, listed here under its primary topic. The topics are the
 ## Software Engineering Craft
 
 [[Software Engineering Craft]] — Engineering practice that predates and outlasts agents: simplicity, architecture, code review, testing, refactoring, debugging, technical writing, and how teams ship.
+- [[Engineering Review Lenses]] — The lsgrep playbook of ~70 named review lenses (core question, probe, false positive, decision rule), evidence graded Measured/Traced/Suspected, review gates ordered compactness-first, and a severity scale rewritten so agent-generated bloat is P1 even in private modules.
 - [[Don't Blame the Auditor (Spafford)]] — Spafford's IEEE S&P essay: the 2026 vulnerability flood is an audit, not a crisis — AI found forty years of willfully deferred technical debt (memory safety, unpayable OT debt, buyer co-signature) and the liability disclaimers that financed it are eroding.
 - [[Software Factories Should Have a Low Output Volume (Goedecke)]] — Goedecke inverts the factory debate's target metric: generate heavily internally but emit one small, actually-good PR a day, because the bottleneck was never code volume but taste and judgement about what to build.
 - [[Formal Methods Theater (Hillel Wayne)]] — Wayne coins "formal methods theater" for AI-era performative verification: a checklist of signs from unreadable AI-written specs to trusting the AI's claim of proof, trading formalization for "AI correctness and AI alignment."
